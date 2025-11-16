@@ -1,0 +1,26 @@
+[general]
+creator=R package 'raster'
+created=2025-10-30 12:37:56
+[data]
+datatype=FLT4S
+byteorder=little
+nbands=5
+bandorder=BIL
+minvalue=1:1:0:6.0578498840332:0
+maxvalue=7:100:368.234313964844:46:96.0058746337891
+nodatavalue=-339999999999999996128486808808066248288
+[legend]
+legendtype=
+values=
+color=
+[description]
+layername=habitat_type:treecover_50:popden_50:humanimpact_1000:imperv_1000
+[georeference]
+nrows=954
+ncols=1116
+xmin=365002.472323531
+ymin=5794551.48221973
+xmax=420802.472323531
+ymax=5842251.48221973
+projection=+proj=utm +zone=33 +ellps=WGS84 +units=m +no_defs
+wkt=PROJCRS["unknown",    BASEGEOGCRS["unknown",        DATUM["Unknown based on WGS84 ellipsoid",            ELLIPSOID["WGS 84",6378137,298.257223563,                LENGTHUNIT["metre",1],                ID["EPSG",7030]]],        PRIMEM["Greenwich",0,            ANGLEUNIT["degree",0.0174532925199433],            ID["EPSG",8901]]],    CONVERSION["UTM zone 33N",        METHOD["Transverse Mercator",            ID["EPSG",9807]],        PARAMETER["Latitude of natural origin",0,            ANGLEUNIT["degree",0.0174532925199433],            ID["EPSG",8801]],        PARAMETER["Longitude of natural origin",15,            ANGLEUNIT["degree",0.0174532925199433],            ID["EPSG",8802]],        PARAMETER["Scale factor at natural origin",0.9996,            SCALEUNIT["unity",1],            ID["EPSG",8805]],        PARAMETER["False easting",500000,            LENGTHUNIT["metre",1],            ID["EPSG",8806]],        PARAMETER["False northing",0,            LENGTHUNIT["metre",1],            ID["EPSG",8807]],        ID["EPSG",16033]],    CS[Cartesian,2],        AXIS["(E)",east,            ORDER[1],            LENGTHUNIT["metre",1,                ID["EPSG",9001]]],        AXIS["(N)",north,            ORDER[2],            LENGTHUNIT["metre",1,                ID["EPSG",9001]]]]

@@ -1,0 +1,17 @@
+Column name	       Description
+tfa_id		       temporal foraging area (TFA) identifier
+ring_number	       animal identifier
+habitat_type	       type of habitat (8 levels)
+time_range95	       time span between first and last GPS location (95% quantile)
+area_ha		       area of TFA in ha
+mean_popden	       mean human population density (inh/ha, 100x100m raster) rat_prom_features      presence of rat promoting features (1 = TRUE)
+rat_or_rat_prom        presence of rats or rat promoting features (1 = TRUE)
+ind_voles 	       indication for the presence of voles (1 = TRUE)
+ind_rats               indication for the presence of rats (1 = TRUE)
+human_presence         area accessible to humans and humans present (1 = TRUE)
+bird_feeding           presence of bird feeding stations (1 = TRUE)
+veg_growing_compost    presence of vegetable growing or composts (1 = TRUE)
+public_waste           presence of excessive public waste (1 = TRUE)
+food_sale              presence of kiosks, food trucks, fast food shops (1 = TRUE)
+high_railway           TFA located on or nearby a highway or railway (1 = TRUE)
+pest_control           presence of active baiting boxes for pest control (1 = TRUE)

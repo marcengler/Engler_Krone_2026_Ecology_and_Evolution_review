@@ -1,0 +1,5 @@
+Column name 	Description
+location_id	individual nest indentifier
+habitat_type	type of habitat at location of nest site
+Longitude	Longitude (proj=utm zone=33 ellps=WGS84)
+Latitude	Latitude (proj=utm zone=33 ellps=WGS84)

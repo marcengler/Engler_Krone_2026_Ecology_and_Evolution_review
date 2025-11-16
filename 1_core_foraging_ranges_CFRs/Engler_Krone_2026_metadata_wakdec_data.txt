@@ -1,0 +1,9 @@
+Column name	Description
+relocation_id	GPS location identifier
+ring_number	animal identifier
+sex	        sex (m = male, f = female)
+Longitude	Longitude (decimal degrees, WGS84, EPSG:4326)
+Latitude	Latitude (decimal degrees, WGS84, EPSG:4326)
+datetime	date and time of the GPS location (UTC+1)
+date	        date of the GPS location
+age_days	age (days) of the bird
